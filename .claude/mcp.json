@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "c:\\Users\\Lenovo\\Desktop\\myprojects\\weather",
+        "run",
+        "mcp_logger.py"
+      ]
+    }
+  }
+}
